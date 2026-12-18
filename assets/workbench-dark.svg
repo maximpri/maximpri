@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 128" width="1200" height="384" role="img">
   <title>Maxim Priezjev</title>
-  <desc>A lakeside desk with a steaming mug and a vintage computer displaying Maxim’s GitHub identicon.</desc>
+  <desc>A view of Toronto across Lake Ontario from a desk with a steaming mug and a vintage computer displaying Maxim’s GitHub identicon.</desc>
   <style>
     .day {display:none}
     @media (prefers-reduced-motion: no-preference) {
@@ -51,7 +51,7 @@
       <path opacity=".7" d="M5 25h1v1H5zM21 8h1v1h-1zM45 23h1v1h-1zM81 10h1v1h-1zM103 19h1v1h-1zM143 13h1v1h-1zM168 23h1v1h-1zM185 6h1v1h-1zM220 24h1v1h-1zM240 9h1v1h-1zM261 36h1v1h-1zM271 18h1v1h-1zM292 5h1v1h-1zM346 16h1v1h-1zM378 24h1v1h-1zM360 6h1v1h-1zM14 52h1v1h-1zM127 26h1v1h-1z"/>
       <g class="spark">
         <use xlink:href="#star" x="59" y="15"/><use xlink:href="#star" x="123" y="7"/>
-        <use xlink:href="#star" x="201" y="17"/><use xlink:href="#star" x="306" y="12"/>
+        <use xlink:href="#star" x="192" y="11"/><use xlink:href="#star" x="306" y="12"/>
         <use xlink:href="#star" x="365" y="30"/><use xlink:href="#star" x="14" y="36"/>
       </g>
     </g>
@@ -62,29 +62,48 @@
     <use xlink:href="#cloudbank" transform="translate(36 51) scale(.85 .65)"/>
     <path fill="#67538f" d="M67 12h28v1H67zM96 14h14v1H96zM207 31h15v1h-15zM225 31h4v1h-4zM260 51h34v2h-34zM251 54h20v1h-20zM125 64h23v1h-23zM154 64h8v1h-8z"/>
 
-    <!-- Snow caps, sunlit rock faces, and three layers of foothills -->
-    <path fill="#94548c" d="M0 61l33 7 10-5 28 14 26-8 7 2 19-5 9 4 5-2 17 7 21-9 12 3 24-7 6 3 8-2 22 13 23-15 13 4 31-17 86 11v38H0z"/>
-    <path fill="#513f80" d="M0 47l17 13 5-3 19 14 31 12 11-5 7 1 16-8 2 1 14-4 15 9 7-3 20 7 17-11 6 2 15-11 4 2 6-5 5 6 4-1 23 13 19-11 20-17 79-16 38 21v41H0z"/>
-    <path fill="#bc6894" d="M4 50l13 10-2 2 8 8-12-5zM22 57l19 14-15-6 3 5-10-9zM122 68l15 9-9-2-4-3-10 6zM180 71l22-10-4 5h3l-13 9 3-5zM212 58l9 5 23 13-15-5-8-4 2 4-7-3-3 4 1-7-5 3zM273 57l10-9-2 13-8 9 2-8-18 11z"/>
-    <path fill="#ffa599" d="M194 67l8-6 4 2 6-5 5 6 4-1 7 4-9-1-1 2-6-6-3 4-2-1-4 3 1-4-3 1-1-1zM117 70l5-2 6 4-6-2-2 2v-2zM267 62l16-14-3 9-2-1-5 6v-3z"/>
-    <path fill="#35396e" d="M0 51l33 13 15 9 22-5 20 8 21 6 20-3 10 2 15-4 8 1 14-6 19 7 22-6 5 1 24-9 6 1 13-3 12-7 21 1v39H0z"/>
-    <path fill="#212d5b" d="M0 52l14 14 15 1 22 9 8-1 15 5 18 1 18 5 21 1 21-4 27-1 25-7 10 2 23-4 13-6 40-9v32H0z"/>
-    <g fill="#122043">
-      <path d="M0 69l49 14 35 4 27 3H0zM166 90l31-4 18-1 21-6 40-9v20z"/>
-      <use xlink:href="#pines" transform="translate(188 84) scale(.2 .1)"/>
-      <use xlink:href="#pines" transform="translate(196 83) scale(.32 .14)"/>
-      <use xlink:href="#pines" transform="translate(207 81) scale(.27 .16)"/>
-      <use xlink:href="#pines" transform="translate(217 78) scale(.35 .22)"/>
-      <use xlink:href="#pines" transform="translate(224 76) scale(.4 .22)"/>
-      <use xlink:href="#pines" transform="translate(236 70) scale(.64 .4)"/>
+    <!-- Toronto from the islands. Leave the sky open behind the lettering. -->
+    <g id="waterfront">
+      <path fill="#94548c" d="M0 79h33v-5h5v3h7V70h7v6h8V64h4v4h4v9h6v-4h8v-4h3v4h5V62h7v13h6v-5h5V59h5v8h5v7h8v-5h6v5h8v-9h9v10h7v-4h5v5h5v-9h7v6h4v-4h5v3h5v-8h5v7h7v3h7v-8h12v5h6V61h5v7h7v-5h5v6h7v-4h8v7h4V61h12v28H0Z"/>
+      <path fill="#714686" d="M0 83h51V69h5v10h7v-6h7v6h5V64h8v10h5v5h6v-8h4v-4h5v7h9v-4h4v-9h7v15h6V64h1v-3h4v3h2v11h4v-4h5v4h7V63h8v12h3v-5h6v7h14v-8h7v7h7V61h5v12h5v6h8v-9h6V56h6v12h6V58h2v-6h4v6h2v18h8V58h7v12h6V57h5v4h7v28H0Z"/>
+      <path fill="#bc6894" d="M81 64h2v10h-2zM102 67h1v7h-1zM121 61h2v14h-2zM134 64h2v11h-2zM158 63h2v11h-2zM201 61h1v11h-1zM225 56h2v13h-2zM239 58h2v15h-2zM253 58h2v12h-2z"/>
+      <path fill="#393475" d="M35 85V75h9v5h12v-6h5v8h8v-5h8v4h6V67h6v13h4v-4h6v5h5v-9h8v7h9v-6h5v7h8v-9h5v8h6v-9h7v11h9v-5h6v6h8v-5h6v6h12V70h5v11h17V64h7v12h4V62h6v9h5v-6h6v13h3V56h7v14h5v-5h8v17h9v7H35Z"/>
+      <path fill="#ffb490" d="M85 69h1v1h-1zM87 71h1v2h-1zM84 75h3v1h-3zM105 74h5v1h-5zM107 77h3v1h-3zM122 75h1v2h-1zM136 73h2v1h-2zM136 76h1v1h-1zM146 71h4v1h-4zM146 74h2v1h-2zM149 76h2v1h-2zM194 72h3v1h-3zM216 66h2v1h-2zM219 69h2v1h-2zM216 71h4v1h-4zM217 73h1v2h-1zM227 65h4v1h-4zM228 68h3v1h-3zM238 66h2v1h-2zM239 69h3v1h-3zM247 58h5v1h-5zM247 61h2v1h-2zM251 63h1v1h-1zM249 65h3v1h-3zM247 67h3v1h-3zM260 68h2v1h-2z"/>
+      <path fill="#212d5b" d="M53 85h26v-4h5v3h14v-5h8v4h9v-5h4v-3h2v8h6v-6h7v6h12v-3h9V68h7v12h5v5h46v-6h5v-4h7v5h5V70h11v8h3v-5h6v5h3v-9h6v8h13v12H53z"/>
+      <path fill="#bc6894" d="M160 68h2v12h-2zM223 75h2v6h-2zM239 70h2v10h-2zM257 69h2v12h-2z"/>
+
+      <!-- Retractable dome, then the CN Tower and its two observation decks. -->
+      <path fill="#212d5b" d="M164 86v-5h3v-3h4v-2h5v-2h12v1h5v2h4v2h3v3h2v4z"/>
+      <path fill="#bc6894" d="M167 81h2v-2h3v-2h5v-2h11v1h5v2h3v2h3v2h-32z"/>
+      <path fill="#ffdfc0" d="M171 79h2v-2h5v-2h10v1h4v2h3v1h-7v-1h-4v-1h-6v1h-3v1zM191 79h4v1h2v1h-5z"/>
+      <path fill="#393475" d="M166 82h3v-2h5v-1h9v1h4v1h2v1h-23z"/>
+      <path fill="#ffb490" d="M169 83h5v1h-5zM175 83h12v1h-12zM189 83h7v1h-7z"/>
+      <path fill="#231b49" d="M207 13h1v10h1v5h1v3h-1v9h5v2h2v3h-2v2h-3v2h-1v15h1v10h1v6h2v6h-13v-6h2v-6h1V64h1V49h-1v-2h-3v-2h-2v-3h2v-2h5v-9h-1v-3h1v-5h1z"/>
+      <path fill="#bc6894" d="M208 23h1v5h-1zM208 31h1v9h-1zM209 49h1v15h1v10h1v6h1v5h-3V74h-1z"/>
+      <path fill="#ff597c" d="M207 13h1v3h-1zM207 19h1v2h-1zM205 28h5v1h-5zM201 40h13v1h-13zM201 45h13v1h-13zM206 50h1v16h-1zM205 66h1v9h-1zM204 75h1v6h-1z"/>
+      <path fill="#ffdfc0" d="M207 16h1v3h-1zM206 29h3v1h-3zM200 42h3v1h-3zM204 42h2v1h-2zM207 42h2v1h-2zM210 42h2v1h-2zM213 42h2v1h-2zM208 47h3v1h-3z"/>
+      <path class="spark" fill="#ff545d" d="M207 11h1v2h-1zM235 51h1v1h-1zM132 60h1v1h-1z"/>
+
+      <path fill="#122043" d="M0 79h45v3h22v3h26v-2h8v2h22v-2h6v2h11v-4h7v4h6v-1h9v1h39v-2h5v2h13v-3h12v-2h8v4h13v-3h10v3h12v5H0z"/>
+      <path fill="#ffb490" d="M97 84h2v1h-2zM104 86h5v1h-5zM118 85h9v1h-9zM143 82h2v1h-2zM131 86h4v1h-4zM149 86h12v1h-12zM168 86h3v1h-3zM176 86h6v1h-6zM199 86h7v1h-7zM212 86h3v1h-3zM221 83h6v1h-6zM231 81h5v1h-5zM247 85h3v1h-3z"/>
     </g>
     <!-- Reflections on the lake -->
     <path fill="url(#water)" d="M0 89h400v39H0z"/>
+    <use xlink:href="#waterfront" transform="translate(0 132) scale(1 -.48)" opacity=".29"/>
     <path fill="#739bd3" d="M66 89h150v1H66zM88 94h29v1H88zM118 92h36v1h-36zM165 93h13v1h-13zM134 99h8v1h-8zM101 104h19v1h-19zM151 102h32v1h-32zM93 111h39v1H93zM124 108h10v1h-10zM79 115h14v1H79zM158 111h11v1h-11zM97 121h10v1H97zM132 116h18v1h-18zM159 124h17v1h-17zM110 119h7v1h-7z"/>
     <path fill="#142855" d="M0 90h101v1H0zM169 90h85v1h-85zM190 92h78v1h-78zM0 95h82v2h17v1H0zM72 101h38v1H72zM174 97h27v1h-27zM163 99h5v1h-5zM142 107h15v1h-15zM120 106h10v1h-10zM86 112h12v1H86zM94 117h31v1H94zM145 120h16v1h-16z"/>
     <g fill="#ffbbab">
       <path d="M205 91h59v1h-59zM221 93h28v1h-28zM213 94h46v1h-46zM194 96h31v1h-31zM222 97h23v2h-23zM181 99h17v1h-17zM202 101h31v1h-31zM190 103h20v1h-20zM172 106h29v1h-29zM165 109h12v1h-12zM180 112h13v1h-13zM154 115h6v1h-6zM138 123h15v1h-15z"/>
       <path class="spark" d="M184 94h7v1h-7zM197 98h15v1h-15zM154 105h9v1h-9zM128 113h9v1h-9zM115 124h6v1h-6z"/>
+    </g>
+    <!-- A dinghy crossing the inner harbour -->
+    <g transform="translate(110 91)">
+      <path fill="#212d5b" d="M9 0h1v17H9zM0 17h21v1h-2v2H3v-1H1z"/>
+      <path fill="#ffdfc0" d="M8 4v12H1v-2h1v-2h2v-2h1V8h1V6h1V4zM11 1h1v2h1v2h1v2h1v2h1v2h1v2h1v3h-7z"/>
+      <path fill="#bc6894" d="M12 6h1v3h1v3h1v2h1v2h-5v-1h1zM6 12h1v4H4v-1h1v-2h1z"/>
+      <path fill="#df5960" d="M10 0h4v1h-2v1h-2zM2 17h16v1H2z"/>
+      <path fill="#142855" d="M3 20h14v1H3zM7 22h12v1H7zM4 24h7v1H4z"/>
+      <path fill="#ffbbab" d="M-7 20h10v1H-7zM17 20h6v1h-6zM4 21h8v1H4zM10 23h8v1h-8zM9 26h6v1H9z"/>
     </g>
     <g fill="#122043">
       <path d="M0 76l50 8 31 6h9v2h11v1H0Z"/>
@@ -126,7 +145,7 @@
         <path transform="translate(91)" d="M0 2h2v3h1v2h1V5h1V2h2v4H6v2H5v1H2V8H1V6H0Z"/>
       </g>
     </defs>
-    <g shape-rendering="geometricPrecision" transform="translate(24 28) scale(2 2.4)">
+    <g shape-rendering="geometricPrecision" transform="translate(19 24) scale(1.76 2.1)">
       <use xlink:href="#name" x=".5" y="1.35" fill="#14233d" stroke="#14233d" stroke-width="1.3"/>
       <use xlink:href="#name" fill="#14233d" stroke="#14233d" stroke-width="1.35"/>
       <use xlink:href="#name" fill="#ffc382" y=".5"/>

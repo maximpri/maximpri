@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 32" width="114" height="96" shape-rendering="crispEdges">
+  <title>Hourglass</title>
+  <path fill="#72829c" opacity=".25" d="M5 28h23v2H5z"/>
+  <path fill="#152442" d="M4 2h24v6h-2v4h-2v2h-3v3h3v2h2v4h2v6H4v-6h2v-4h2v-2h3v-3H8v-2H6V8H4Z"/>
+  <path fill="#997198" d="M6 4h20v3H6zM6 24h20v3H6z"/>
+  <path fill="#ffb681" d="M6 4h18v2H6zM6 24h18v2H6z"/>
+  <path fill="#ffeccd" d="M6 4h12v1H6zM6 24h12v1H6z"/>
+  <path fill="#308a97" d="M8 8h16v3h-2v2h-3v5h3v2h2v3H8v-3h2v-2h3v-5h-3v-2H8z"/>
+  <path fill="#9cf5cf" d="M8 8h13v3h-2v2h-2v5h3v2h2v3H8v-3h2v-2h4v-6h-4v-2H8z"/>
+  <path fill="#924b5b" d="M11 10h10v1h-2v2h-2v1h-2v-1h-2v-2h-2zM10 22h2v-1h2v-2h4v2h2v1h2v1H10z"/>
+  <path fill="#ffc059" d="M12 10h7v1h-2v1h-3v-1h-2zM15 15h2v2h-2zM12 22h2v-2h3v1h2v2h-7z"/>
+</svg>

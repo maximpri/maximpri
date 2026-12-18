@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 32" width="114" height="96" shape-rendering="crispEdges">
+  <title>Mechanical keyboard</title>
+  <path fill="#72829c" opacity=".25" d="M3 27h28v2H3z"/>
+  <path fill="#72829c" d="M14 12V5h2V3h6v2h-5v7zM22 5h3v2h-3zM25 3h4v2h-4z"/>
+  <path fill="#152442" d="M2 9h28v2h2v15h-2v2H2v-2H0V11h2z"/>
+  <path fill="#a57b94" d="M2 12h28v14H2z"/>
+  <path fill="#ffe6b9" d="M2 11h28v12H2z"/>
+  <path fill="#fff8dc" d="M2 11h28v1H2zM2 12h1v10H2z"/>
+  <path fill="#634764" d="M4 13h3v2H4zM8 13h3v2H8zM12 13h3v2h-3zM16 13h3v2h-3zM20 13h3v2h-3zM24 13h4v2h-4zM4 16h5v2H4zM10 16h3v2h-3zM14 16h3v2h-3zM18 16h3v2h-3zM22 16h6v2h-6zM4 19h3v2H4zM8 19h15v2H8zM24 19h4v2h-4z"/>
+  <path fill="#ed6d4b" d="M4 13h3v2H4zM22 16h6v2h-6z"/>
+  <path fill="#37968e" d="M8 19h15v2H8z"/>
+</svg>
