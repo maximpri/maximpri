@@ -14,7 +14,8 @@ I write **Rust tools for local AI**. Working in finance made me particular about
 See why your local LLM slowed down. Track tokens per second alongside GPU use, memory pressure and paging. [Demo](https://github.com/maximpri/mlxtop/blob/v3.9.1/assets/demo/mlxtop-demo.gif) · [Install](https://github.com/maximpri/mlxtop#install)
 
 ```sh
-brew install maximpri/tap/mlxtop
+brew install \
+  maximpri/tap/mlxtop
 mlxtop
 ```
 
