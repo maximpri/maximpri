@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 32" width="114" height="96" shape-rendering="crispEdges">
+  <title>Wireless router</title>
+  <path fill="#72829c" opacity=".25" d="M3 28h26v2H3z"/>
+  <path fill="#238c89" d="M7 7V5h2V4h2V3h10v1h2v1h2v2h-3V6h-2V5h-8v1h-2v1zM10 10V8h3V7h6v1h3v2h-4V9h-4v1zM14 11h4v3h-4z"/>
+  <path fill="#152442" d="M3 7h3v10h20V7h3v12h1v2h1v6h-2v1H3v-1H1v-6h1v-2h1Z"/>
+  <path fill="#a88494" d="M4 8h1v11H4zM27 8h1v11h-1zM3 21h26v5H3z"/>
+  <path fill="#ffe7b7" d="M5 18h22v2h1v1H4v-1h1z"/>
+  <path fill="#f7bb8a" d="M3 22h22v4H3z"/>
+  <path fill="#162940" d="M4 22h19v3H4z"/>
+  <path fill="#89f8ae" d="M5 23h2v1H5zM9 23h2v1H9zM13 23h2v1h-2z"/>
+  <path fill="#ff8754" d="M19 23h2v1h-2z"/>
+  <path fill="#694663" d="M26 22h2v2h-2z"/>
+</svg>
