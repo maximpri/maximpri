@@ -5,10 +5,6 @@
   </picture>
 </p>
 
-<p align="center">
-  <strong>Senior Director, Cloud Platform Engineering at Kinaxis</strong> &nbsp;·&nbsp; Toronto,&nbsp;Canada &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/maximpriezjev/">LinkedIn</a>
-</p>
-
 I write **Rust tools for local AI**. I wanted to see what was slowing down the model on my Mac Studio, so I [built mlxtop](https://www.linkedin.com/posts/maximpriezjev_a-top-for-local-llms-on-your-mac-ive-activity-7504045817205272576-7uJZ) with my own coding agent, Duet. That agent is now **Declass**.
 
 ## [<img align="absmiddle" width="54" src="assets/mlxtop.svg" alt="">mlxtop](https://github.com/maximpri/mlxtop) &nbsp;[<img align="absmiddle" src="assets/mlxtop-release.svg" alt="Latest mlxtop release">](https://github.com/maximpri/mlxtop/releases/latest)
@@ -36,8 +32,3 @@ mlxtop
 [<img align="absmiddle" width="38" src="assets/resets.svg" alt="">**CodexResets**](https://github.com/maximpri/CodexResets) forecasts when you’ll hit a Codex limit and whether a banked reset will save you time.
 
 [<img align="absmiddle" width="38" src="assets/keyboard.svg" alt="">**win2mac-remap**](https://github.com/maximpri/win2mac-remap) maps Win to Option and Alt to Command on the Windows keyboard you choose.
-
-## Writing on LinkedIn
-
-- 2026 · [Can two coding models cost less?](https://www.linkedin.com/pulse/duet-coding-agent-cut-model-costs-35-benchmarked-maxim-priezjev-6ycnc)
-- 2024 · [Why every company needs an SRE](https://www.linkedin.com/pulse/why-every-company-needs-sre-maxim-priezjev-ujisc)
